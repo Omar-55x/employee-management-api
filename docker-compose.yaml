@@ -1,7 +1,7 @@
 services:
   api:
     build: .
-    image: express-api:1.0.0
+    image: emp-api:1.0.0
     env_file:
       - .env
     environment:
