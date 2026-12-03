@@ -16,11 +16,11 @@ const createAdmin = async () => {
         await mongoose.connect(MONGO_URI);
 
         // Check if admin already exists
-        const existingAdmin = await User.findOne({
+        const existingUser = await User.findOne({
             username: ADMIN_USERNAME
         });
 
-        if (existingAdmin) {
+        if (existingUser) {
             if (existingUser.roles?.Admin === ROLES_LIST.Admin) {
                 console.log('Admin already exists. No changes made.');
                 return;
